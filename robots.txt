@@ -1,7 +1,9 @@
 User-agent: *
 Allow: /
 Disallow: /admin.html
+Disallow: /approve.html
+Disallow: /copy-code.html
 Disallow: /_legacy_backups/
 
 Sitemap: https://sunildanawale.github.io/Mahabaleshwartaxi/sitemap.xml
-Sitemap: https://sunildanawale.github.io/Mahabaleshwartaxi/sitemap.txt
+Sitemap: https://sunildanawale.github.io/Mahabaleshwartaxi/sitemap-main.xml
