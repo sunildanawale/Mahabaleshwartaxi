@@ -45,7 +45,7 @@
             const currentPath = window.location.pathname.split('/').pop() || 'index.html';
             document.querySelectorAll('.navbar__link').forEach(link => {
                 const href = link.getAttribute('href');
-                if (href && (href === currentPath || (currentPath === '' && href === 'index.html'))) {
+                if (href && (href === currentPath || ((currentPath === '' || currentPath === 'index.html') && (href === './' || href === 'index.html')))) {
                     link.classList.add('navbar__link--active');
                 } else if (!link.classList.contains('navbar__link--cta')) {
                     link.classList.remove('navbar__link--active');
