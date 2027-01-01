@@ -1989,16 +1989,18 @@
 
                             <div class="form-group" style="margin-bottom: 0; position: relative;">
 
-                                <label class="form-label" for="pickupTime"
+                                <span class="form-label"
                                     style="font-size: 0.63rem; font-weight: 700; color: #94a3b8; margin-bottom: 3px; display: block; letter-spacing: 0.05em; text-transform: uppercase;">
-                                    Pickup Time </label>
+                                    Driver Dispatch </span>
 
-                                <div style="position: relative;">
+                                <div title="Sightseeing cabs depart 09:00 AM – 10:00 AM per Taxi Union schedule; Outstation flight/train timing selectable inside Booking Portal"
+                                    style="width: 100%; height: 35px; padding: 6px 8px; background: rgba(15, 23, 42, 0.45); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 8px; font-size: 0.78rem; font-weight: 700; color: #38bdf8; box-sizing: border-box; display: flex; align-items: center; gap: 5px; white-space: nowrap; overflow: hidden;">
 
-                                    <input type="time" id="pickupTime" class="form-input hero-dark-input" value="09:00"
-                                        style="width: 100%; height: 35px; padding: 6px 8px; background: rgba(15, 23, 42, 0.45); border: 1px solid rgba(255,255,255,0.12); border-radius: 8px; font-size: 0.84rem; font-weight: 600; color: #ffffff; transition: all 0.3s ease; box-sizing: border-box; outline: none; color-scheme: dark;">
+                                    <i class="fa-solid fa-clock" style="font-size: 0.75rem; flex-shrink: 0;"></i>
+                                    <span>09:00–10:00 AM</span>
 
                                 </div>
+                                <input type="hidden" id="pickupTime" value="09:00">
 
                             </div>
 
